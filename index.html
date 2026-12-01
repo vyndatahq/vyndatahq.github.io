@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Vyndata | Independent security for software written with AI</title>
+  <meta name="description" content="Vyndata is an independent security practice for teams that build with AI. We review what the machine wrote before it reaches your customers, and give you the record to prove it.">
+  <link rel="canonical" href="https://vyndata.net/">
+  <meta name="theme-color" content="#0b0b10">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Vyndata">
+  <meta property="og:title" content="Vyndata | Independent security for software written with AI">
+  <meta property="og:description" content="Ship fast. Ship verified. We review what the machine wrote before it reaches your customers, and give you the record to prove it.">
+  <meta property="og:url" content="https://vyndata.net/">
+  <meta property="og:image" content="https://vyndata.net/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Vyndata. Ship fast. Ship verified.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preload" href="assets/fonts/ibm-plex-serif-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+
+  <div class="night">
+    <header class="site-header wrap">
+      <a class="brand" href="./" aria-label="Vyndata, home">
+        <img src="assets/img/vyndata-logo-glow-on-dark.svg" width="640" height="192" alt="Vyndata">
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-extra" href="#what-we-do">What we do</a>
+        <a class="nav-extra" href="#standard">Our standard</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="main">
+    <div class="night">
+      <section class="hero wrap">
+        <div class="stream" aria-hidden="true">
+          <div class="stream-track">
+<pre>+ export async function createSession(user) {
++   const token = jwt.sign({ id: user.id }, SECRET);
+<span class="bad">+   res.cookie("session", token);</span>
++   return token;
++ }
++ app.post("/upload", async (req, res) =&gt; {
+<span class="bad">+   const target = path.join(UPLOADS, req.body.name);</span>
++   await fs.writeFile(target, req.body.data);
++   res.json({ ok: true });
++ });
++ function renderComment(comment) {
+<span class="bad">+   return `&lt;p&gt;${comment.text}&lt;/p&gt;`;</span>
++ }
++ const rows = await db.query(
+<span class="bad">+   `SELECT * FROM orders WHERE user = ${id}`</span>
++ );
++ if (req.query.debug) {
+<span class="bad">+   return res.send(process.env);</span>
++ }
++ router.get("/invoice/:id", (req, res) =&gt; {
+<span class="bad">+   res.sendFile(`/invoices/${req.params.id}.pdf`);</span>
++ });
+<span class="bad">+ const hash = md5(password);</span>
+<span class="bad">+ await users.update({ role: req.body.role });</span>
+</pre>
+<pre>+ export async function createSession(user) {
++   const token = jwt.sign({ id: user.id }, SECRET);
+<span class="bad">+   res.cookie("session", token);</span>
++   return token;
++ }
++ app.post("/upload", async (req, res) =&gt; {
+<span class="bad">+   const target = path.join(UPLOADS, req.body.name);</span>
++   await fs.writeFile(target, req.body.data);
++   res.json({ ok: true });
++ });
++ function renderComment(comment) {
+<span class="bad">+   return `&lt;p&gt;${comment.text}&lt;/p&gt;`;</span>
++ }
++ const rows = await db.query(
+<span class="bad">+   `SELECT * FROM orders WHERE user = ${id}`</span>
++ );
++ if (req.query.debug) {
+<span class="bad">+   return res.send(process.env);</span>
++ }
++ router.get("/invoice/:id", (req, res) =&gt; {
+<span class="bad">+   res.sendFile(`/invoices/${req.params.id}.pdf`);</span>
++ });
+<span class="bad">+ const hash = md5(password);</span>
+<span class="bad">+ await users.update({ role: req.body.role });</span>
+</pre>
+          </div>
+        </div>
+        <h1 class="hero-title">
+          <span class="voice-machine"><span class="typed">Ship fast.</span></span>
+          <span class="voice-record">Ship verified<span class="stop">.</span></span>
+        </h1>
+        <p class="lede">AI now writes production code in minutes. Vyndata is the independent security check on what it wrote: we review it before it reaches your customers, and give you the record to prove it.</p>
+        <p class="actions">
+          <a class="button" href="mailto:hello@vyndata.net?subject=Security%20review%20enquiry">Email us about your project</a>
+          <a class="text-link" href="#what-we-do">See what we do</a>
+        </p>
+      </section>
+
+      <section class="problem wrap" aria-labelledby="problem-title">
+        <div class="problem-head">
+          <h2 class="title" id="problem-title">Software is now written faster than anyone can check it<span class="stop">.</span></h2>
+          <p class="body">AI coding tools removed the slowest part of building software, which was writing it. They did not remove the part that keeps it safe. Work that took a week now takes an afternoon, and it ships with the same confidence as before.</p>
+        </div>
+
+        <div class="evidence">
+          <p class="evidence-text">When Veracode tested more than 100 AI models, <span class="num">45%</span> of coding tasks came back with a security flaw. In its report a year later, the figure was <span class="num">44%</span>.</p>
+          <p class="source">Sources: Veracode GenAI Code Security Report, <a class="text-link" href="https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/" rel="noopener noreferrer">2025</a> and <a class="text-link" href="https://www.veracode.com/wp-content/uploads/2026-GenAI-Report-Infographic.pdf" rel="noopener noreferrer">2026</a>.</p>
+        </div>
+
+        <dl class="observations">
+          <div class="observation">
+            <dt>It looks finished.</dt>
+            <dd>Machine-written code compiles, passes its own tests and reads cleanly. That polish is the reason its flaws go unnoticed.</dd>
+          </div>
+          <div class="observation">
+            <dt>It reviews itself.</dt>
+            <dd>The same kind of model that wrote the code is more and more often the one asked to approve it.</dd>
+          </div>
+          <div class="observation">
+            <dt>It leaves no record.</dt>
+            <dd>When a customer or an auditor asks what was checked before release, most teams have no answer to give.</dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+
+    <div class="turn">
+      <div class="turn-sheet">
+      <section class="pivot wrap" aria-label="Our position">
+        <p class="pivot-statement">The tool that wrote the code should not be the one that approves it<span class="stop">.</span></p>
+        <div class="pivot-body">
+          <p>Vyndata is an independent security practice for teams that build with AI.</p>
+          <p>We did not write your code and we do not sell the tools that did. Our only job is to tell you, with evidence, whether it is safe to ship.</p>
+        </div>
+      </section>
+      </div>
+    </div>
+
+    <div class="day">
+      <section class="services wrap" id="what-we-do" aria-labelledby="services-title">
+        <div class="services-head">
+          <h2 class="title" id="services-title">What we do<span class="stop" aria-hidden="true"></span></h2>
+          <p class="body">We work by engagement, scoped to what you are shipping and how your team builds it.</p>
+        </div>
+        <div class="service">
+          <h3>Security review of AI-written code</h3>
+          <p>We read what your AI tools produced before it is released: authentication, access control, data handling, secrets and dependencies. Every finding comes with the evidence and the fix.</p>
+        </div>
+        <div class="service">
+          <h3>Application security testing</h3>
+          <p>We test the running product the way an attacker would, with particular attention to the weaknesses that machine-written code repeats.</p>
+        </div>
+        <div class="service">
+          <h3>Security testing of AI features and agents</h3>
+          <p>If your product uses a model, we test what it can be talked into: prompt injection, exposure of data, and misuse of the tools it can reach.</p>
+        </div>
+        <div class="service">
+          <h3>Verification inside your delivery process</h3>
+          <p>We help your team place an independent security check inside the build, so that every AI-written change is checked and recorded as routine, not as an exception.</p>
+        </div>
+      </section>
+    </div>
+
+    <div class="wash">
+      <section class="proof wrap" aria-labelledby="proof-title">
+        <div class="proof-grid">
+          <div class="proof-text">
+            <h2 class="title" id="proof-title">A record, not a reassurance<span class="stop">.</span></h2>
+            <p class="body">Every engagement ends with a written record you can hand to a customer, an investor or an auditor.</p>
+            <p class="body">It states what was checked, what was found, what was fixed, and how we confirmed the fix.</p>
+          </div>
+
+          <figure class="record">
+            <div class="record-sheet">
+              <div class="record-head">
+                <p class="record-title">Change record</p>
+                <p class="record-note">Illustrative example</p>
+              </div>
+              <dl class="record-fields">
+                <div><dt>Change</dt><dd>Add account lookup to the support dashboard</dd></div>
+                <div><dt>Written by</dt><dd>AI coding assistant</dd></div>
+                <div><dt>Checked by</dt><dd>Vyndata, independent review</dd></div>
+              </dl>
+              <pre class="record-code" tabindex="0" aria-label="Code excerpt, lines 41 to 46. Lines 42 and 43 are flagged."><code><span class="line"><span class="ln">41</span><span class="mark"></span>async function findAccount(email) {</span><span class="line is-caught"><span class="ln">42</span><span class="mark"></span>  const rows = await db.query(</span><span class="line is-caught"><span class="ln">43</span><span class="mark"></span>    `SELECT * FROM accounts WHERE email = '${email}'`</span><span class="line"><span class="ln">44</span><span class="mark"></span>  );</span><span class="line"><span class="ln">45</span><span class="mark"></span>  return rows[0];</span><span class="line"><span class="ln">46</span><span class="mark"></span>}</span></code></pre>
+              <dl class="record-fields record-results">
+                <div class="caught"><dt>Caught</dt><dd>Lines 42 to 43. Input from the user is placed directly into a database query, which allows SQL injection. Severity: high.</dd></div>
+                <div><dt>Fixed</dt><dd>Query rewritten to use bound parameters.</dd></div>
+                <div><dt>Re-tested</dt><dd>Passed.</dd></div>
+                <div><dt>Released</dt><dd>After the fix.</dd></div>
+              </dl>
+            </div>
+            <figcaption>An illustrative example of a change record. It does not describe a real client.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+
+    <div class="day">
+      <section class="standard wrap" id="standard" aria-labelledby="standard-title">
+        <h2 class="title" id="standard-title">Our standard<span class="stop" aria-hidden="true"></span></h2>
+        <dl class="principles">
+          <div class="principle">
+            <dt>Independent by design.</dt>
+            <dd>We have no stake in your code or in the tools that wrote it. That is what makes our answer worth having.</dd>
+          </div>
+          <div class="principle">
+            <dt>Evidence over assertion.</dt>
+            <dd>No finding reaches you until we have reproduced it ourselves. Every figure we quote links to its source.</dd>
+          </div>
+          <div class="principle">
+            <dt>Written to be read.</dt>
+            <dd>Our reports are clear enough for a founder and precise enough for an auditor.</dd>
+          </div>
+          <div class="principle">
+            <dt>No theatre.</dt>
+            <dd>We do not sell fear, and we will never describe anything as unhackable.</dd>
+          </div>
+        </dl>
+
+        <div class="verify">
+          <h3>A security firm should be easy to check. Start with this page.</h3>
+          <ul class="verify-list">
+            <li>It runs no scripts and sets no cookies.</li>
+            <li>It loads nothing from other companies: no trackers, no analytics, no outside fonts.</li>
+            <li>Our security contact is published at <a class="text-link" href=".well-known/security.txt">/.well-known/security.txt</a>.</li>
+            <li>Every figure on this page links to the report it came from.</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="night">
+      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
+        <h2 class="title" id="contact-title">Tell us what you are shipping<span class="stop">.</span></h2>
+        <p class="body">Send a few lines about your product and how your team uses AI to build it. We will reply with how we would approach it.</p>
+        <a class="contact-address" href="mailto:hello@vyndata.net?subject=Security%20review%20enquiry">hello@vyndata.net</a>
+        <p class="contact-note">To report a security issue with Vyndata itself, write to <a class="text-link" href="mailto:security@vyndata.net">security@vyndata.net</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <div class="night">
+    <footer class="site-footer wrap">
+      <img class="footer-logo" src="assets/img/vyndata-logo-glow-on-dark.svg" width="640" height="192" alt="Vyndata">
+      <div class="footer-meta">
+        <span>&copy; 2026 Vyndata</span>
+        <a href="privacy.html">Privacy</a>
+        <a href="https://www.linkedin.com/company/vyndatahq" rel="noopener noreferrer">LinkedIn</a>
+        <a href=".well-known/security.txt">Security contact</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

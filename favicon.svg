@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Vyndata">
+  <title>Vyndata</title>
+  <style>
+    .sq { fill: #0b0b10; } .mk { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) { .sq { fill: #ffffff; } .mk { fill: #0b0b10; } }
+  </style>
+  <rect class="sq" width="128" height="128" rx="28"/>
+  <path class="mk" d="M24 32L32 32L32 88L40 88L40 80Q40 72 48 72L60 72L60 32L68 32L68 60L96 60Q104 60 104 68L104 96L96 96L96 68L68 68L68 72Q68 80 60 80L48 80L48 88Q48 96 40 96L24 96Z"/>
+  <path fill="#ff3131" d="M96 32L104 32L104 52L96 52Z"/>
+</svg>

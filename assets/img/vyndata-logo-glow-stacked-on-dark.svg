@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-64 -32 480 356" width="960" height="712" role="img" aria-label="Vyndata">
+  <title>Vyndata</title>
+  <defs>
+    <!-- Red neon glow of the wordmark, same recipe as the original logo -->
+    <filter id="vyndata-glow" filterUnits="userSpaceOnUse" x="-64" y="-32" width="480" height="356" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.75" result="near"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8.77" result="mid"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="26.32" result="far"/>
+      <feComposite in="near" in2="mid" operator="arithmetic" k1="0" k2="0.65" k3="0.45" k4="0" result="nearmid"/>
+      <feComposite in="nearmid" in2="far" operator="arithmetic" k1="0" k2="1" k3="0.25" k4="0" result="shape"/>
+      <feFlood flood-color="#ff3131" result="colour"/>
+      <feComposite in="colour" in2="shape" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Glow of the icon, kept inside the white square -->
+    <filter id="vyndata-tile-glow" filterUnits="userSpaceOnUse" x="96" y="0" width="160" height="160" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.969" result="near"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6.75" result="mid"/>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="22.5" result="far"/>
+      <feComposite in="near" in2="mid" operator="arithmetic" k1="0" k2="0.4" k3="0.42" k4="0" result="nearmid"/>
+      <feComposite in="nearmid" in2="far" operator="arithmetic" k1="0" k2="1" k3="0.3" k4="0" result="shape"/>
+      <feFlood flood-color="#ff3131" result="colour"/>
+      <feComposite in="colour" in2="shape" operator="in" result="glow"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="vyndata-tile"><rect x="96" y="0" width="160" height="160" rx="35"/></clipPath>
+  </defs>
+  <g id="vyndata-wordmark">
+    <path fill="#ffffff" filter="url(#vyndata-glow)" d="M0 196L8 196L8 252L18 252L18 244Q18 236 26 236L36 236L36 196L44 196L44 236Q44 244 36 244L26 244L26 252Q26 260 18 260L0 260Z M52 196L60 196L60 224L88 224Q96 224 96 232L96 260L88 260L88 232L60 232Q52 232 52 224Z M88 196L96 196L96 216L88 216Z M104 260L104 204Q104 196 112 196L140 196Q148 196 148 204L148 260L140 260L140 204L112 204L112 260Z M156 196L192 196Q200 196 200 204L200 252Q200 260 192 260L156 260L156 212L164 212L164 252L192 252L192 204L156 204Z M208 260L208 204Q208 196 216 196L244 196Q252 196 252 204L252 260L244 260L244 204L216 204L216 260Z M260 196L300 196L300 204L260 204Z M276 212L284 212L284 260L276 260Z M308 260L308 204Q308 196 316 196L344 196Q352 196 352 204L352 260L344 260L344 204L316 204L316 260Z"/>
+    <path id="vyndata-accent" fill="#ff3131" d="M224 236L236 236L236 244L224 244Z M324 236L336 236L336 244L324 244Z"/>
+  </g>
+  <g id="vyndata-icon" clip-path="url(#vyndata-tile)">
+    <rect x="96" y="0" width="160" height="160" fill="#ffffff"/>
+    <g filter="url(#vyndata-tile-glow)">
+      <path fill="#0b0b10" d="M131 44L140 44L140 107L151.25 107L151.25 98Q151.25 89 160.25 89L171.5 89L171.5 44L180.5 44L180.5 75.5L212 75.5Q221 75.5 221 84.5L221 116L212 116L212 84.5L180.5 84.5L180.5 89Q180.5 98 171.5 98L160.25 98L160.25 107Q160.25 116 151.25 116L131 116Z"/>
+      <path id="vyndata-icon-accent" fill="#ff3131" d="M212 44L221 44L221 66.5L212 66.5Z"/>
+    </g>
+  </g>
+</svg>
