@@ -12,4 +12,4 @@ Plain HTML and CSS. No build step, no JavaScript, no cookies, and nothing loaded
 | `assets/img/` | Logo and social preview image |
 | `.well-known/security.txt` | Security contact |
 
-Enquiries: hello@vyndata.net. Security reports: security@vyndata.net.
+Enquiries and security reports: hello@vyndata.net.
