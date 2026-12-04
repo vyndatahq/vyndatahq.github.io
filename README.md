@@ -1,6 +1,6 @@
 # Vyndata website
 
-Source of the Vyndata website, published at https://vyndatahq.github.io.
+Source of the Vyndata website, published at https://vyndata.net.
 
 Plain HTML and CSS. No build step, no JavaScript, no cookies, and nothing loaded from other companies.
 
