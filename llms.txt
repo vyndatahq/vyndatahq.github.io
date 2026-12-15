@@ -33,11 +33,12 @@ Values: collaboration and innovation, customer-centricity, integrity.
 
 ## Open-source projects
 
-Our motives go beyond the commercial. We build our tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them. The three projects with the most stars:
+Our motives go beyond the commercial. We build our tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them. The projects shown on the website:
 
 - [Flight-Tracker](https://github.com/vyndatahq/Flight-Tracker): OSINT tool. A Python tool that tracks flights in real time. It gives up-to-date information on the status, location and other details of flights from airlines worldwide.
 - [awesome-osint-toolkit](https://github.com/vyndatahq/awesome-osint-toolkit): OSINT resource list. A curated collection of open-source intelligence tools and resources, for investigative journalists, OSINT enthusiasts, cyber security researchers and privacy advocates.
 - [hotshotbot](https://github.com/vyndatahq/hotshotbot): Chat bot. A simple AIML chat bot written in C#: a computer program you can talk to. It was designed to help you build your first AIML chat bot.
+- [Sudo-Security-Bypass-CVE-2019-14287](https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287): Security proof of concept. Tests for CVE-2019-14287. In Sudo before 1.8.28, an attacker with a Runas ALL sudoer account can bypass certain policy blacklists by invoking sudo with a crafted user ID.
 - [All projects](https://github.com/vyndatahq)
 
 ## Why it matters
@@ -71,7 +72,7 @@ Yes. You can monitor progress while the testing runs and gain insight into your 
 
 ### Does Vyndata publish open-source tools?
 
-Yes. Our projects are public on GitHub, including Flight-Tracker, awesome-osint-toolkit and hotshotbot.
+Yes. Our projects are public on GitHub, including Flight-Tracker, awesome-osint-toolkit, hotshotbot and a proof of concept for CVE-2019-14287.
 
 ### How do we start?
 
