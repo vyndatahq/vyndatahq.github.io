@@ -1,6 +1,6 @@
 # Vyndata
 
-> Vyndata is a cyber security company for the era of AI-written code. Its team of professionally skilled cyber security experts and OSINT researchers provides comprehensive security testing to protect software products against vulnerabilities and cyber threats, whether the code was written by people or by AI.
+> Vyndata is an independent security practice for teams that build software with AI. Its team of professionally skilled cyber security experts and OSINT researchers provides comprehensive security testing to protect software products against vulnerabilities and cyber threats, whether the code was written by people or by AI.
 
 Position: the tool that wrote the code should not be the one that approves it. The check on a product's code comes from people with hands-on, practical skills, not from the tool that wrote it. Vyndata works worldwide, in English.
 
@@ -50,9 +50,9 @@ When Veracode tested more than 100 AI models, 45% of coding tasks came back with
 
 ### What does Vyndata do?
 
-Vyndata provides comprehensive security testing to protect your product against vulnerabilities and cyber threats, whether the code was written by people or by AI. Testing is customised to your product and uses recognised industry standards.
+Vyndata is an independent security practice for teams that build software with AI. We provide comprehensive security testing to protect your product against vulnerabilities and cyber threats. Testing is customised to your product and uses recognised industry standards.
 
-### Why does AI-generated code need security testing?
+### Why does AI-generated code need independent security testing?
 
 Because it looks finished when it may not be. When Veracode tested more than 100 AI models, 45% of coding tasks came back with a security flaw. The tool that wrote the code should not be the one that approves it.
 
