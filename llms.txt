@@ -1,6 +1,6 @@
 # Vyndata
 
-> Vyndata is an open community of professionally skilled cyber security experts and OSINT researchers. It provides comprehensive security testing to protect software products against vulnerabilities and cyber threats, whether the code was written by people or by AI.
+> Vyndata is a cyber security company for the era of AI-written code. Its team of professionally skilled cyber security experts and OSINT researchers provides comprehensive security testing to protect software products against vulnerabilities and cyber threats, whether the code was written by people or by AI.
 
 Position: the tool that wrote the code should not be the one that approves it. The check on a product's code comes from people with hands-on, practical skills, not from the tool that wrote it. Vyndata works worldwide, in English.
 
@@ -22,8 +22,6 @@ Comprehensive security testing to protect a product against vulnerabilities and 
 
 A team of highly skilled professionals from different fields: cyber security experts, OSINT researchers and developers.
 
-- Collaboration and knowledge sharing: our community-driven approach encourages teamwork and the sharing of ideas, and that makes the security work stronger.
-- Inclusivity and education: the community offers learning opportunities to people from all backgrounds, and helps them grow in cyber security and other skills.
 - Many disciplines, one team: we unite experts in OSINT, cyber security and development to tackle security challenges together.
 - Comprehensive problem-solving: our range of expertise lets us look at a security issue from every side and arrive at a well-rounded solution.
 
@@ -33,7 +31,7 @@ Values: collaboration and innovation, customer-centricity, integrity.
 
 ## Open-source projects
 
-Our motives go beyond the commercial. We build our tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them. The projects shown on the website:
+We build our tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them. The projects shown on the website:
 
 - [Flight-Tracker](https://github.com/vyndatahq/Flight-Tracker): OSINT tool. A Python tool that tracks flights in real time. It gives up-to-date information on the status, location and other details of flights from airlines worldwide.
 - [awesome-osint-toolkit](https://github.com/vyndatahq/awesome-osint-toolkit): OSINT resource list. A curated collection of open-source intelligence tools and resources, for investigative journalists, OSINT enthusiasts, cyber security researchers and privacy advocates.
@@ -60,7 +58,7 @@ Because it looks finished when it may not be. When Veracode tested more than 100
 
 ### Who is behind Vyndata?
 
-An open community of professionally skilled cyber security experts and OSINT researchers, working together with developers.
+A team of professionally skilled cyber security experts and OSINT researchers, working together with developers.
 
 ### Can we decide what is tested?
 
