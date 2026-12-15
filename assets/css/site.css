@@ -246,6 +246,14 @@ dl, dd, ul { margin: 0; padding: 0; }
 .verify-list li::before { content: ""; position: absolute; left: 0; top: 1.5rem; width: 0.6rem; height: 0.4rem; background: var(--red); }
 .verify-list li:first-child::before { top: 0.75rem; }
 
+/* Common questions: plain questions with plain answers, for readers and for search and AI systems that quote the page. */
+.questions { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; padding-block: var(--section); }
+.question { position: relative; padding-block: clamp(1.6rem, 2.8vw, 2.4rem); }
+.question::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(to right, var(--red) 3rem, transparent 3rem), linear-gradient(to bottom, var(--rule) 1px, transparent 1px); }
+.question:last-child { padding-bottom: 0; }
+.question h3 { font-family: var(--serif); font-size: clamp(1.3rem, 1.1rem + 0.7vw, 1.65rem); line-height: 1.25; letter-spacing: -0.01em; max-width: 24em; }
+.question p { margin-top: 0.75rem; max-width: 35em; color: var(--muted); }
+
 /* Contact and footer */
 .contact { position: relative; z-index: 0; padding-block: var(--section) clamp(4rem, 8vw, 7rem); }
 .contact .body { margin-top: 1.75rem; }
@@ -274,7 +282,7 @@ dl, dd, ul { margin: 0; padding: 0; }
   .stream { display: none; }
 }
 @media (max-width: 54rem) {
-  .problem-head, .services-head, .service, .proof-grid, .verify { grid-template-columns: minmax(0, 1fr); }
+  .problem-head, .services-head, .service, .proof-grid, .verify, .questions { grid-template-columns: minmax(0, 1fr); }
   .observations, .principles { grid-template-columns: minmax(0, 1fr); }
   .problem-head { align-items: start; }
   .pivot-body { margin-left: 0; }
@@ -289,7 +297,7 @@ dl, dd, ul { margin: 0; padding: 0; }
 }
 
 /* ---------- Motion ----------
-   All motion is CSS; the site runs no scripts. Three kinds:
+   All motion is CSS; the site runs no JavaScript. Three kinds:
    1. One load sequence: the sign switches on, the machine types, the record comes into focus.
    2. The code stream in the hero.
    3. Scroll-linked motion, only where the browser supports it. Without support the page is simply still.
@@ -350,6 +358,7 @@ dl, dd, ul { margin: 0; padding: 0; }
     .services-head > *, .service > *,
     .proof-text > *,
     .standard > .title, .principle, .verify > h3, .verify-list li,
+    .questions > .title, .question,
     .contact > .title, .contact > .body, .contact-address {
       animation: rise linear both;
       animation-timeline: view();

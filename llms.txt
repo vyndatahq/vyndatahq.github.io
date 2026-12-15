@@ -1,0 +1,64 @@
+# Vyndata
+
+> Vyndata is an independent security practice for teams that build software with AI. It reviews and tests AI-generated code before release and gives the client a written record of what was checked, what was found and what was fixed.
+
+Position: the tool that wrote the code should not be the one that approves it. Vyndata did not write the client's code and does not sell AI coding tools. It works by engagement, worldwide, in English.
+
+- Website: https://vyndata.net/
+- Contact (enquiries and security reports): hello@vyndata.net
+- LinkedIn: https://www.linkedin.com/company/vyndatahq
+- GitHub: https://github.com/vyndatahq
+- Tagline: Ship fast. Ship verified.
+
+## Services
+
+- **Security review of AI-written code:** We read what your AI tools produced before it is released: authentication, access control, data handling, secrets and dependencies. Every finding comes with the evidence and the fix.
+- **Application security testing:** We test the running product the way an attacker would, with particular attention to the weaknesses that machine-written code repeats.
+- **Security testing of AI features and agents:** If your product uses a model, we test what it can be talked into: prompt injection, exposure of data, and misuse of the tools it can reach.
+- **Verification inside your delivery process:** We help your team place an independent security check inside the build, so that every AI-written change is checked and recorded as routine, not as an exception.
+
+## How Vyndata works
+
+- Independent by design: no stake in the client's code or in the tools that wrote it.
+- Evidence over assertion: no finding is reported until Vyndata has reproduced it.
+- Every engagement ends with a written record a client can hand to a customer, an investor or an auditor.
+- Fixes are re-tested, and the record states how the fix was confirmed.
+
+## Why it matters
+
+When Veracode tested more than 100 AI models, 45% of coding tasks came back with a security flaw; a year later the figure was 44%. Sources:
+
+- [Veracode GenAI Code Security Report 2025, press release](https://www.veracode.com/press-release/ai-generated-code-poses-major-security-risks-in-nearly-half-of-all-development-tasks-veracode-research-reveals/)
+- [Veracode 2026 GenAI report, infographic](https://www.veracode.com/wp-content/uploads/2026-GenAI-Report-Infographic.pdf)
+
+## Common questions
+
+### What does Vyndata do?
+
+Vyndata is an independent security practice for teams that build software with AI. We review and test AI-generated code before it is released, and give you a written record of what was checked, what was found and what was fixed.
+
+### Why does AI-generated code need an independent security review?
+
+Because it looks finished when it may not be. When Veracode tested more than 100 AI models, 45% of coding tasks came back with a security flaw. The tool that wrote the code should not be the one that approves it.
+
+### Is Vyndata a tool or a service?
+
+A service. We work by engagement, scoped to what you are shipping and how your team builds it. We did not write your code and we do not sell the tools that did.
+
+### What do we receive at the end of an engagement?
+
+A written record you can hand to a customer, an investor or an auditor. It states what was checked, what was found, what was fixed, and how we confirmed the fix.
+
+### Do you test products that use AI models or agents?
+
+Yes. If your product uses a model, we test what it can be talked into: prompt injection, exposure of data, and misuse of the tools it can reach.
+
+### How do we start?
+
+Email hello@vyndata.net with a few lines about your product and how your team uses AI to build it. We will reply with how we would approach it.
+
+## Pages
+
+- [Home](https://vyndata.net/): what Vyndata does, its services, its standard and how to get in touch
+- [Privacy](https://vyndata.net/privacy.html): the website sets no cookies and runs no analytics or tracking
+- [Security contact](https://vyndata.net/.well-known/security.txt)
