@@ -31,7 +31,7 @@
   <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/ibm-plex-serif-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/site.css?v=88574feb17">
+  <link rel="stylesheet" href="assets/css/site.css?v=605837051c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -169,7 +169,7 @@
           "name": "Does Vyndata publish open-source tools?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Our security and OSINT projects are public on GitHub, including Flight-Tracker, The-Hacker-News-Scraper and a proof of concept for CVE-2019-14287."
+            "text": "Yes. Our projects are public on GitHub, including Flight-Tracker, awesome-osint-toolkit and hotshotbot."
           }
         },
         {
@@ -188,35 +188,34 @@
       "description": "A Python tool that tracks flights in real time. It gives up-to-date information on the status, location and other details of flights from airlines worldwide.",
       "keywords": "OSINT tool",
       "codeRepository": "https://github.com/vyndatahq/Flight-Tracker",
-      "license": "https://opensource.org/licenses/MIT",
       "publisher": {
         "@id": "https://vyndata.net/#organization"
       },
-      "programmingLanguage": "Python"
+      "programmingLanguage": "Python",
+      "license": "https://opensource.org/licenses/MIT"
     },
     {
       "@type": "SoftwareSourceCode",
-      "name": "The-Hacker-News-Scraper",
-      "description": "Collects the latest articles from the security news site The Hacker News and delivers them to a Discord channel of your choice.",
-      "keywords": "Security tool",
-      "codeRepository": "https://github.com/vyndatahq/The-Hacker-News-Scraper",
-      "license": "https://opensource.org/licenses/MIT",
+      "name": "awesome-osint-toolkit",
+      "description": "A curated collection of open-source intelligence tools and resources, for investigative journalists, OSINT enthusiasts, cyber security researchers and privacy advocates.",
+      "keywords": "OSINT resource list",
+      "codeRepository": "https://github.com/vyndatahq/awesome-osint-toolkit",
       "publisher": {
         "@id": "https://vyndata.net/#organization"
       },
-      "programmingLanguage": "Python"
+      "license": "https://www.gnu.org/licenses/agpl-3.0.html"
     },
     {
       "@type": "SoftwareSourceCode",
-      "name": "Sudo-Security-Bypass-CVE-2019-14287",
-      "description": "A proof of concept that tests for CVE-2019-14287. In Sudo before 1.8.28, an attacker with a Runas ALL sudoer account can bypass certain policy blacklists by invoking sudo with a crafted user ID.",
-      "keywords": "Security proof of concept",
-      "codeRepository": "https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287",
-      "license": "https://opensource.org/licenses/MIT",
+      "name": "hotshotbot",
+      "description": "A simple AIML chat bot written in C#: a computer program you can talk to. It was designed to help you build your first AIML chat bot.",
+      "keywords": "Chat bot",
+      "codeRepository": "https://github.com/vyndatahq/hotshotbot",
       "publisher": {
         "@id": "https://vyndata.net/#organization"
       },
-      "programmingLanguage": "Shell"
+      "programmingLanguage": "C#",
+      "license": "https://opensource.org/licenses/MIT"
     }
   ]
 }
@@ -454,7 +453,7 @@
       <section class="projects wrap" id="open-source" aria-labelledby="projects-title">
         <div class="section-head">
           <h2 class="title" id="projects-title">We push because once we pulled<span class="stop">.</span></h2>
-          <p class="body">Our motives go beyond the commercial. We build our security and OSINT tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them.</p>
+          <p class="body">Our motives go beyond the commercial. We build our tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them.</p>
         </div>
         <div class="project">
           <div class="project-name">
@@ -465,17 +464,17 @@
         </div>
         <div class="project">
           <div class="project-name">
-            <h3><a href="https://github.com/vyndatahq/The-Hacker-News-Scraper" rel="noopener noreferrer">The-Hacker-News-Scraper</a></h3>
-            <p class="project-kind">Security tool</p>
+            <h3><a href="https://github.com/vyndatahq/awesome-osint-toolkit" rel="noopener noreferrer">awesome-osint-toolkit</a></h3>
+            <p class="project-kind">OSINT resource list</p>
           </div>
-          <p>Collects the latest articles from the security news site The Hacker News and delivers them to a Discord channel of your choice.</p>
+          <p>A curated collection of open-source intelligence tools and resources, for investigative journalists, OSINT enthusiasts, cyber security researchers and privacy advocates.</p>
         </div>
         <div class="project">
           <div class="project-name">
-            <h3><a href="https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287" rel="noopener noreferrer">Sudo-Security-Bypass-<span class="keep">CVE-2019-14287</span></a></h3>
-            <p class="project-kind">Security proof of concept</p>
+            <h3><a href="https://github.com/vyndatahq/hotshotbot" rel="noopener noreferrer">hotshotbot</a></h3>
+            <p class="project-kind">Chat bot</p>
           </div>
-          <p>A proof of concept that tests for CVE-2019-14287. In Sudo before 1.8.28, an attacker with a Runas ALL sudoer account can bypass certain policy blacklists by invoking sudo with a crafted user ID.</p>
+          <p>A simple AIML chat bot written in C#: a computer program you can talk to. It was designed to help you build your first AIML chat bot.</p>
         </div>
         <p class="projects-more"><a class="text-link" href="https://github.com/vyndatahq" rel="noopener noreferrer">See all our projects on GitHub</a></p>
       </section>
@@ -507,7 +506,7 @@
           </div>
           <div class="question">
             <h3>Does Vyndata publish open-source tools?</h3>
-            <p>Yes. Our security and OSINT projects are public on <a class="text-link" href="https://github.com/vyndatahq" rel="noopener noreferrer">GitHub</a>, including Flight-Tracker, The-Hacker-News-Scraper and a proof of concept for CVE-2019-14287.</p>
+            <p>Yes. Our projects are public on <a class="text-link" href="https://github.com/vyndatahq" rel="noopener noreferrer">GitHub</a>, including Flight-Tracker, awesome-osint-toolkit and hotshotbot.</p>
           </div>
           <div class="question">
             <h3>How do we start?</h3>

@@ -262,8 +262,6 @@ dl, dd, ul { margin: 0; padding: 0; }
 .project h3 { font-family: var(--mono); font-weight: 500; font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.3rem); line-height: 1.4; overflow-wrap: anywhere; }
 .project h3 a { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 0.28em; transition: text-underline-offset 0.2s ease, color 0.2s ease; }
 .project h3 a:hover { color: #e11d1d; text-underline-offset: 0.42em; }
-/* Keeps an identifier such as a CVE number on one line. */
-.keep { white-space: nowrap; }
 .project-kind { margin-top: 0.5rem; font-size: 0.9375rem; color: var(--muted); }
 .project > p { max-width: 35em; color: var(--muted); }
 .projects-more { padding-top: clamp(1.75rem, 3.2vw, 2.75rem); border-top: 1px solid var(--rule); }
