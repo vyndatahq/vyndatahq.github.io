@@ -181,9 +181,11 @@ dl, dd, ul { margin: 0; padding: 0; }
 .pivot-body { margin-top: clamp(2.5rem, 6vw, 5rem); margin-left: auto; max-width: 33rem; font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.3rem); }
 .pivot-body p + p { margin-top: 1em; color: var(--muted); }
 
+/* Section head: the title on the left, a short explanation on the right. */
+.section-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 6vw, 6rem); align-items: end; padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+
 /* What we do */
 .services { padding-block: clamp(3rem, 6vw, 5rem) var(--section); }
-.services-head { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(1.5rem, 6vw, 6rem); align-items: end; padding-bottom: clamp(2.5rem, 5vw, 4rem); }
 .service { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(0.75rem, 6vw, 6rem); padding-block: clamp(1.75rem, 3.2vw, 2.75rem); }
 .service::before, .service:last-child::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(to right, var(--red) 3rem, transparent 3rem), linear-gradient(to bottom, var(--rule) 1px, transparent 1px); transform-origin: left; }
 .service:last-child::after { height: 1px; background: var(--rule); }
@@ -193,7 +195,7 @@ dl, dd, ul { margin: 0; padding: 0; }
 .service h3 { font-family: var(--serif); font-size: clamp(1.4rem, 1.15rem + 1vw, 1.95rem); line-height: 1.2; letter-spacing: -0.01em; max-width: 14em; }
 .service p { max-width: 35em; color: var(--muted); }
 
-/* The record */
+/* The example finding */
 .proof { padding-block: var(--section); }
 .proof-grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2.5rem, 6vw, 6rem); align-items: start; }
 .proof-text .body { margin-top: 1.75rem; }
@@ -231,9 +233,9 @@ dl, dd, ul { margin: 0; padding: 0; }
 .record-fields .caught dt::before { content: ""; display: inline-block; width: 0.4rem; height: 0.95rem; margin-right: 0.5rem; background: var(--red); vertical-align: -0.12em; }
 .record figcaption { margin-top: 0.9rem; font-size: 0.9375rem; color: var(--muted); }
 
-/* Our standard */
-.standard { padding-block: var(--section); }
-.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2.25rem, 5vw, 4.5rem) clamp(2rem, 6vw, 6rem); margin-top: clamp(3rem, 6vw, 5.5rem); }
+/* Who we are */
+.about { padding-block: var(--section); }
+.principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(2.25rem, 5vw, 4.5rem) clamp(2rem, 6vw, 6rem); margin-top: clamp(0.75rem, 2vw, 1.75rem); }
 .principle { position: relative; padding-top: 1.5rem; }
 .principle::before { content: ""; position: absolute; top: 0; left: 0; width: 3rem; height: 3px; background: var(--red); }
 .principle dt { font-family: var(--serif); font-size: clamp(1.4rem, 1.15rem + 1vw, 1.95rem); line-height: 1.2; letter-spacing: -0.01em; }
@@ -245,6 +247,26 @@ dl, dd, ul { margin: 0; padding: 0; }
 .verify-list li:first-child { border-top: 0; padding-top: 0.2rem; }
 .verify-list li::before { content: ""; position: absolute; left: 0; top: 1.5rem; width: 0.6rem; height: 0.4rem; background: var(--red); }
 .verify-list li:first-child::before { top: 0.75rem; }
+/* The mission: a longer statement on the left, so it is set a little smaller and wider than the other block headings. */
+.mission h3 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.15rem); line-height: 1.16; max-width: 15em; }
+.mission + .verify { margin-top: clamp(3rem, 6vw, 5rem); }
+.mission .verify-list { margin-top: 1.6rem; }
+.mission .verify-list li { font-family: var(--serif); font-size: 1.25rem; line-height: 1.3; }
+.mission .verify-list li::before { top: 1.6rem; }
+.mission .verify-list li:first-child::before { top: 0.85rem; }
+
+/* Open source: one row for each project. The name is the repository's own name, so it is set in the machine voice. */
+.projects { padding-block: var(--section); }
+.project { position: relative; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(0.75rem, 6vw, 6rem); padding-block: clamp(1.75rem, 3.2vw, 2.75rem); }
+.project::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px; background: linear-gradient(to right, var(--red) 3rem, transparent 3rem), linear-gradient(to bottom, var(--rule) 1px, transparent 1px); transform-origin: left; }
+.project h3 { font-family: var(--mono); font-weight: 500; font-size: clamp(1.05rem, 0.95rem + 0.45vw, 1.3rem); line-height: 1.4; overflow-wrap: anywhere; }
+.project h3 a { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 0.28em; transition: text-underline-offset 0.2s ease, color 0.2s ease; }
+.project h3 a:hover { color: #e11d1d; text-underline-offset: 0.42em; }
+/* Keeps an identifier such as a CVE number on one line. */
+.keep { white-space: nowrap; }
+.project-kind { margin-top: 0.5rem; font-size: 0.9375rem; color: var(--muted); }
+.project > p { max-width: 35em; color: var(--muted); }
+.projects-more { padding-top: clamp(1.75rem, 3.2vw, 2.75rem); border-top: 1px solid var(--rule); }
 
 /* Common questions: plain questions with plain answers, for readers and for search and AI systems that quote the page. */
 .questions { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; padding-block: var(--section); }
@@ -282,15 +304,17 @@ dl, dd, ul { margin: 0; padding: 0; }
   .stream { display: none; }
 }
 @media (max-width: 54rem) {
-  .problem-head, .services-head, .service, .proof-grid, .verify, .questions { grid-template-columns: minmax(0, 1fr); }
+  .problem-head, .section-head, .service, .project, .proof-grid, .verify, .questions { grid-template-columns: minmax(0, 1fr); }
   .observations, .principles { grid-template-columns: minmax(0, 1fr); }
   .problem-head { align-items: start; }
   .pivot-body { margin-left: 0; }
 }
+@media (max-width: 48rem) {
+  .nav-extra { display: none; }
+}
 @media (max-width: 36rem) {
   body { font-size: 1.0625rem; }
   .brand { --w: 11.75rem; }
-  .nav-extra { display: none; }
   .record-fields > div { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; padding-block: 0.55rem; }
   .ln { width: 2.6rem; padding-right: 0.6rem; }
   .mark { margin-right: 0.6rem; }
@@ -327,14 +351,12 @@ dl, dd, ul { margin: 0; padding: 0; }
 @keyframes draw { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes unfold { from { clip-path: inset(0 4vw 0 4vw round 1.75rem 1.75rem 0 0); } to { clip-path: inset(0 0 0 0 round 0); } }
 @keyframes light-up { from { opacity: 0.1; } to { opacity: 1; } }
-/* The record: a band reads the code line by line, marks the two bad lines, then the outcome is written. */
+/* The example finding: a band reads the code line by line, marks the two bad lines, then the finding is written. */
 @keyframes scan { 0% { transform: translateY(0); opacity: 0; } 4%, 46% { opacity: 1; } 50%, 100% { transform: translateY(calc(5 * var(--code-line))); opacity: 0; } }
 @keyframes catch-first { 0%, 9% { opacity: 0; transform: scaleY(0); } 13%, 100% { opacity: 1; transform: scaleY(1); } }
 @keyframes catch-second { 0%, 19% { opacity: 0; transform: scaleY(0); } 23%, 100% { opacity: 1; transform: scaleY(1); } }
 @keyframes result-1 { 0%, 52% { opacity: 0; transform: translateY(0.5rem); } 62%, 100% { opacity: 1; transform: none; } }
 @keyframes result-2 { 0%, 64% { opacity: 0; transform: translateY(0.5rem); } 74%, 100% { opacity: 1; transform: none; } }
-@keyframes result-3 { 0%, 76% { opacity: 0; transform: translateY(0.5rem); } 86%, 100% { opacity: 1; transform: none; } }
-@keyframes result-4 { 0%, 88% { opacity: 0; transform: translateY(0.5rem); } 98%, 100% { opacity: 1; transform: none; } }
 
 @media (prefers-reduced-motion: no-preference) {
   /* 1. Load sequence */
@@ -355,9 +377,10 @@ dl, dd, ul { margin: 0; padding: 0; }
   @supports (animation-timeline: view()) {
     .problem .title, .problem-head .body, .evidence-text, .observation,
     .pivot-statement, .pivot-body,
-    .services-head > *, .service > *,
+    .section-head > *, .service > *,
     .proof-text > *,
-    .standard > .title, .principle, .verify > h3, .verify-list li,
+    .principle, .verify > h3, .mission .body, .verify-list li,
+    .project > *, .projects-more,
     .questions > .title, .question,
     .contact > .title, .contact > .body, .contact-address {
       animation: rise linear both;
@@ -367,7 +390,7 @@ dl, dd, ul { margin: 0; padding: 0; }
     .observation:nth-child(2), .principle:nth-child(even) { animation-range: entry 3rem entry 18rem; }
     .observation:nth-child(3) { animation-range: entry 5rem entry 20rem; }
 
-    .service::before, .service:last-child::after {
+    .service::before, .service:last-child::after, .project::before {
       animation: draw linear both;
       animation-timeline: view();
       animation-range: entry 0px entry 24rem;
@@ -395,8 +418,6 @@ dl, dd, ul { margin: 0; padding: 0; }
     .line:nth-child(3) { animation-name: tint-second; }
     .record-results > div:nth-child(1) { animation-name: result-1; }
     .record-results > div:nth-child(2) { animation-name: result-2; }
-    .record-results > div:nth-child(3) { animation-name: result-3; }
-    .record-results > div:nth-child(4) { animation-name: result-4; }
 
     .progress { display: block; animation: grow linear both; animation-timeline: scroll(root block); }
 

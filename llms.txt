@@ -1,8 +1,8 @@
 # Vyndata
 
-> Vyndata is an independent security practice for teams that build software with AI. It reviews and tests AI-generated code before release and gives the client a written record of what was checked, what was found and what was fixed.
+> Vyndata is an open community of professionally skilled cyber security experts and OSINT researchers. It provides comprehensive security testing to protect software products against vulnerabilities and cyber threats, whether the code was written by people or by AI.
 
-Position: the tool that wrote the code should not be the one that approves it. Vyndata did not write the client's code and does not sell AI coding tools. It works by engagement, worldwide, in English.
+Position: the tool that wrote the code should not be the one that approves it. The check on a product's code comes from people with hands-on, practical skills, not from the tool that wrote it. Vyndata works worldwide, in English.
 
 - Website: https://vyndata.net/
 - Contact (enquiries and security reports): hello@vyndata.net
@@ -10,19 +10,35 @@ Position: the tool that wrote the code should not be the one that approves it. V
 - GitHub: https://github.com/vyndatahq
 - Tagline: Ship fast. Ship verified.
 
-## Services
+## What Vyndata does
 
-- **Security review of AI-written code:** We read what your AI tools produced before it is released: authentication, access control, data handling, secrets and dependencies. Every finding comes with the evidence and the fix.
-- **Application security testing:** We test the running product the way an attacker would, with particular attention to the weaknesses that machine-written code repeats.
-- **Security testing of AI features and agents:** If your product uses a model, we test what it can be talked into: prompt injection, exposure of data, and misuse of the tools it can reach.
-- **Verification inside your delivery process:** We help your team place an independent security check inside the build, so that every AI-written change is checked and recorded as routine, not as an exception.
+Comprehensive security testing to protect a product against vulnerabilities and cyber threats, whether the code was written by people or by AI.
 
-## How Vyndata works
+- **Customised security testing:** Testing built around your product. We use recognised industry standards to address the risks that are particular to you.
+- **Scope set with you:** You customise the scope of your security testing programme, so the effort goes where your product needs the most protection.
+- **Progress you can follow:** You can monitor progress while the testing runs and gain insight into your programme as it happens.
 
-- Independent by design: no stake in the client's code or in the tools that wrote it.
-- Evidence over assertion: no finding is reported until Vyndata has reproduced it.
-- Every engagement ends with a written record a client can hand to a customer, an investor or an auditor.
-- Fixes are re-tested, and the record states how the fix was confirmed.
+## Who Vyndata is
+
+A team of highly skilled professionals from different fields: cyber security experts, OSINT researchers and developers.
+
+- Collaboration and knowledge sharing: our community-driven approach encourages teamwork and the sharing of ideas, and that makes the security work stronger.
+- Inclusivity and education: the community offers learning opportunities to people from all backgrounds, and helps them grow in cyber security and other skills.
+- Many disciplines, one team: we unite experts in OSINT, cyber security and development to tackle security challenges together.
+- Comprehensive problem-solving: our range of expertise lets us look at a security issue from every side and arrive at a well-rounded solution.
+
+Mission: to advocate for privacy, transparency and ethical responsibility in all digital interactions. In an era where data is more valuable than ever, we take the responsibility of protecting it seriously.
+
+Values: collaboration and innovation, customer-centricity, integrity.
+
+## Open-source projects
+
+Our motives go beyond the commercial. We build our security and OSINT tools in the open on GitHub, where every change is tracked and anyone can use them and help improve them.
+
+- [Flight-Tracker](https://github.com/vyndatahq/Flight-Tracker): OSINT tool. A Python tool that tracks flights in real time. It gives up-to-date information on the status, location and other details of flights from airlines worldwide.
+- [The-Hacker-News-Scraper](https://github.com/vyndatahq/The-Hacker-News-Scraper): Security tool. Collects the latest articles from the security news site The Hacker News and delivers them to a Discord channel of your choice.
+- [Sudo-Security-Bypass-CVE-2019-14287](https://github.com/vyndatahq/Sudo-Security-Bypass-CVE-2019-14287): Security proof of concept. Tests for CVE-2019-14287. In Sudo before 1.8.28, an attacker with a Runas ALL sudoer account can bypass certain policy blacklists by invoking sudo with a crafted user ID.
+- [All projects](https://github.com/vyndatahq)
 
 ## Why it matters
 
@@ -35,23 +51,27 @@ When Veracode tested more than 100 AI models, 45% of coding tasks came back with
 
 ### What does Vyndata do?
 
-Vyndata is an independent security practice for teams that build software with AI. We review and test AI-generated code before it is released, and give you a written record of what was checked, what was found and what was fixed.
+Vyndata provides comprehensive security testing to protect your product against vulnerabilities and cyber threats, whether the code was written by people or by AI. Testing is customised to your product and uses recognised industry standards.
 
-### Why does AI-generated code need an independent security review?
+### Why does AI-generated code need security testing?
 
 Because it looks finished when it may not be. When Veracode tested more than 100 AI models, 45% of coding tasks came back with a security flaw. The tool that wrote the code should not be the one that approves it.
 
-### Is Vyndata a tool or a service?
+### Who is behind Vyndata?
 
-A service. We work by engagement, scoped to what you are shipping and how your team builds it. We did not write your code and we do not sell the tools that did.
+An open community of professionally skilled cyber security experts and OSINT researchers, working together with developers.
 
-### What do we receive at the end of an engagement?
+### Can we decide what is tested?
 
-A written record you can hand to a customer, an investor or an auditor. It states what was checked, what was found, what was fixed, and how we confirmed the fix.
+Yes. You customise the scope of your security testing programme, so the effort goes where your product needs the most protection.
 
-### Do you test products that use AI models or agents?
+### Can we follow the testing while it runs?
 
-Yes. If your product uses a model, we test what it can be talked into: prompt injection, exposure of data, and misuse of the tools it can reach.
+Yes. You can monitor progress while the testing runs and gain insight into your programme as it happens.
+
+### Does Vyndata publish open-source tools?
+
+Yes. Our security and OSINT projects are public on GitHub, including Flight-Tracker, The-Hacker-News-Scraper and a proof of concept for CVE-2019-14287.
 
 ### How do we start?
 
@@ -59,6 +79,6 @@ Email hello@vyndata.net with a few lines about your product and how your team us
 
 ## Pages
 
-- [Home](https://vyndata.net/): what Vyndata does, its services, its standard and how to get in touch
+- [Home](https://vyndata.net/): what Vyndata does, who it is, its open-source projects and how to get in touch
 - [Privacy](https://vyndata.net/privacy.html): the website sets no cookies and runs no analytics or tracking
 - [Security contact](https://vyndata.net/.well-known/security.txt)
